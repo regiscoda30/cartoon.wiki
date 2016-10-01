@@ -25,7 +25,7 @@ Bienvenue dans notre "cartoon wiki"!
   </li>
   <a href="https://openclassrooms.com/courses/simplifiez-vos-developpements-javascript-avec-jquery">Jquery by le Zero</a>              </li>
   <li>
-   <a href="https://christinecha.github.io/choreographer-js/"</a>
+   <a href="https://christinecha.github.io/choreographer-js/">Encore et toujours Jquery</a>
   </li>
 
 </ol>
