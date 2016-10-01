@@ -16,4 +16,21 @@ Bienvenue dans notre "cartoon wiki"!
    <li> 
   <a href="https://jaetheme.com/balises-html5/"> Rappel Html</a>
   </li>
+    <li>
+  <a href="http://www.la-petite-fabrique-de-site.com/creation-sites/wp-content/uploads/2012/06/Memento-HTML.pdf">Encore un      Rappel Html</a>
+  </li> 
+  <li>
+  <a href="https://api.jquery.com/">Petit rappel Jquery</a>
+  </li>
+
 </ol>
+<h2>[Listes des #id et des .class=]</h2>
+<ul>
+   <li></li>
+   <li></li>
+   <li></li>
+   <li></li>
+   <li></li>
+   <li></li>
+   <li></li>
+</ul>
