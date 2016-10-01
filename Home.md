@@ -29,7 +29,7 @@ Bienvenue dans notre "cartoon wiki"!
   </li>
 
 </ol>
-<h3><a href="https://github.com/regiscoda30/cartoon/wiki/Check-list:">Aller à la checklist</a></h3>
+_**<h3><a href="https://github.com/regiscoda30/cartoon/wiki/Check-list:">Aller à la checklist</a></h3>**_
 <h2>[Listes des #id et des .class=]</h2>
 <ul>
    <li></li>
