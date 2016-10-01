@@ -22,6 +22,8 @@ Bienvenue dans notre "cartoon wiki"!
   <li>
   <a href="https://api.jquery.com/">Petit rappel Jquery</a>
   </li>
+  </li>
+  <a href="https://openclassrooms.com/courses/simplifiez-vos-developpements-javascript-avec-jquery">Jquery by le Zero</a>            </li>
 
 </ol>
 <h2>[Listes des #id et des .class=]</h2>
