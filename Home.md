@@ -38,4 +38,5 @@ Bienvenue dans notre "cartoon wiki"!
    <li></li>
    <li></li>
    <li></li>
+<p><a href="https://github.com/regiscoda30/cartoon/wiki/Home/_edit">Editer!</a></p>
 </ul>
