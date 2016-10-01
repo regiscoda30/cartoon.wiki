@@ -39,5 +39,5 @@ _**<h3><a href="https://github.com/regiscoda30/cartoon/wiki/Check-list:">Aller Ã
    <li></li>
    <li></li>
    <li></li>
-<p><a href="https://github.com/regiscoda30/cartoon/wiki/Home/_edit">Editer!</a></p>
+<p><a href="https://github.com/regiscoda30/cartoon/wiki/Home/_edit">Editez!</a></p>
 </ul>
