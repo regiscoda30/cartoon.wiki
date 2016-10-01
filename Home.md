@@ -13,4 +13,7 @@ Bienvenue dans notre "cartoon wiki"!
    <li>
    <a href="https://developer.mozilla.org/fr/docs/Web/CSS/Index"> La bible du css!!</a>
    </li>
+   <li> 
+  <a href="https://jaetheme.com/balises-html5/"> Rappel Html</a>
+  </li>
 </ol>
