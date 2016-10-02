@@ -38,6 +38,12 @@ Bienvenue dans notre "cartoon wiki"!
  </li>
 
 </ol>
+<h2>[Outils]</h2>
+<ol>
+   <li><a href="http://www.noisetexturegenerator.com/">Generateur de texture</a>
+   </li>
+</ol>
+
 _**<h3><a href="https://github.com/regiscoda30/cartoon/wiki/Check-list:">Aller à la checklist</a></h3>**_
 <h2>[Listes des #id et des .class=]</h2>
 <ul>
