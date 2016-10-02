@@ -38,16 +38,16 @@ Bienvenue dans notre "cartoon wiki"!
 _**<h3><a href="https://github.com/regiscoda30/cartoon/wiki/Check-list:">Aller à la checklist</a></h3>**_
 <h2>[Listes des #id et des .class=]</h2>
 <ul>
-   <li>#corp: ecran pc</li>
-   <li>#bureau:bureau avec elements</li>
-   <li>#icone1:icone de bureau</li>
-   <li>#icone2:icone de bureau</li>
-   <li>#icone3:icone de bureau</li>
-   <li>#icone4:icone de bureau</li>
-   <li>#page:fenetre de bureau</li>
-   <li>.defileParent:defilement</li>
-   <li>#navWin:menu der_faux footer</li>
-   <li>#logoWin:logo</li>
-   <li>#button:bouton </li>
+  <li>#corp=> ecran pc</li>
+   <li>#bureau=> bureau avec elements</li>
+   <li>#icone1=> icone de bureau</li>
+   <li>#icone2=> icone de bureau</li>
+   <li>#icone3=> icone de bureau</li>
+   <li>#icone4=> icone de bureau</li>
+   <li>#page=> fenetre de bureau</li>
+   <li>.defileParent=> defilement</li>
+   <li>#navWin=> menu der_faux footer</li>
+   <li>#logoWin=> logo</li>
+   <li>#button=> bouton </li>
 <p><a href="https://github.com/regiscoda30/cartoon/wiki/Home/_edit">Editez!</a></p>
 </ul>
