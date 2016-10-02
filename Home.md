@@ -27,6 +27,9 @@ Bienvenue dans notre "cartoon wiki"!
   <li>
    <a href="https://christinecha.github.io/choreographer-js/">Encore et toujours Jquery</a>
   </li>
+  <li>
+<a href="http://www.alsacreations.com/tuto/lire/547-faire-un-site-pour-toutes-les-resolutions.html"> Dimension Css</a>
+</li>
 
 </ol>
 _**<h3><a href="https://github.com/regiscoda30/cartoon/wiki/Check-list:">Aller à la checklist</a></h3>**_
